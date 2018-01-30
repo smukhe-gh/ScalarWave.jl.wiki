@@ -4,5 +4,9 @@
 
 * Have methods to go from a single patch to multiple patches. Note that you have different dimensional vector spaces.
 * Figure out the actual work done by the algorithm and the cost of memory access. Accessing memory is ~100 times more expensive than a floating point operation.
+* Dump data using standard libraries. For eg.; use HDF5. 
  
-
+### 20th January 2018
+* Use rational numbers for a test case [TD]
+* Compute the coefficients direction wise. This is much cheaper than doing the entire matrix solve. [D]
+* Pass in a tuple of boundary conditions in the future [F].
