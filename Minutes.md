@@ -1,5 +1,9 @@
 # Meeting Minutes
 
+### 1st February 2018
+* Use enums for basis type or boundary types
+* Convert patch interpolation operations to element-wise operations.
+
 ### 30th January 2018
 * Have methods to go from a single patch to multiple patches. Note that you have different dimensional vector spaces.
 * Figure out the actual work done by the algorithm and the cost of memory access. Accessing memory is ~100 times more expensive than a floating point operation.
