@@ -4,9 +4,9 @@
 * Write plotting scripts for Julia. Use HDF5 (JDL?) to store output. 
 * H-convergence doesn't look good. Check where the error is on the grid. The error should go down as 1/2^n. 
 * Have test cases for the restriction and prolongation routines. Test R.P = I and (P.R)^2 = P.R
-— Test Gaussian Integration. 
-— Test the convergence routines with exact functions (polynomials).
-— Project the boundary conditions onto the grid (current errors could be due to aliasing). 
+* Test Gaussian Integration. 
+* Test the convergence routines with exact functions (polynomials).
+* Project the boundary conditions onto the grid (current errors could be due to aliasing). 
 
 ### 1st February 2018
 * Use enums for basis type or boundary types
