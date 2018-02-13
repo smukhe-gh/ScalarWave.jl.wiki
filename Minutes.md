@@ -28,5 +28,5 @@
 * Have a test case to check summation by parts property. [TD]
 * Have a function that takes in the boundaries and gives a patch. [D]
 * Have custom types representing patches and boundaries. [D]
-* Implement. Futures should always be initialized for the most expensive parts of the computation. [TD]
+* Implement Futures. Futures should always be initialized for the most expensive parts of the computation. [TD]
 * Test h and p convergence. [D]
