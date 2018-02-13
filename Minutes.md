@@ -24,6 +24,7 @@
 * Pass in a tuple of boundary conditions in the future. [F]
 
 ### 16th January 2018
+* Express the operator and boundary conditions as D+B, instead of replacing rows.
 * Check the commutativity of the derivative operator. [D]
 * Have a test case to check summation by parts property. [TD]
 * Have a function that takes in the boundaries and gives a patch. [D]
