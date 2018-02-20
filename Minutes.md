@@ -1,11 +1,20 @@
 # Meeting Minutes
 
+### 20th February 2018
+* Define structs for local and global coordinates, and if necessary, define their algebras (vector spaces).
+* Make the code dimension independent. Could help catch errors.
+* Have 1D functions for coordinate transformation. 
+* Debug coordinate transformations [see code for comments].
+* Test edge cases for coordinate transformations. 
+* Use Cartesian Indices.
+* To check Gaussian integration accuracy, set the upper limit on the threshold of allowed error using eps.
+
 ### 9th February 2018
-* Write plotting scripts for Julia. Use HDF5 (JDL?) to store output. 
+* Write plotting scripts for Julia. Use HDF5 (JDL?) to store output. [D]
 * H-convergence doesn't look good. Check where the error is on the grid. The error should go down as 1/2^n. 
 * Have test cases for the restriction and prolongation routines. Test R.P = I and (P.R)^2 = P.R
-* Test Gaussian Integration. 
-* Test the convergence routines with exact functions (polynomials).
+* Test Gaussian Integration. [D]
+* Test the convergence routines with exact functions (polynomials).[D]
 * Project the boundary conditions onto the grid (current errors could be due to aliasing). 
 
 ### 1st February 2018
