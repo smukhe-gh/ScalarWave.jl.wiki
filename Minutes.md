@@ -1,4 +1,8 @@
 # Meeting Minutes
+### 21st February 2018
+* Sketch a plan for layering up the code. Patches should know as little as possible about their environment.
+* Re-define the functions such that a patch only knows of coordinate bounds?
+* Re-write functions to represent a function on a patch/multiple patches.
 
 ### 20th February 2018
 * Define structs for local and global coordinates, and if necessary, define their algebras (vector spaces).
