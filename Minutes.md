@@ -6,41 +6,41 @@
 
 ### 20th February 2018
 * Define structs for local and global coordinates, and if necessary, define their algebras (vector spaces).
-* Make the code dimension independent. Could help catch errors.
-* Have 1D functions for coordinate transformation. 
-* Debug coordinate transformations [see code for comments].
-* Test edge cases for coordinate transformations. 
-* Use Cartesian Indices.
+* Make the code dimension independent. Could help catch errors. [IP]
+* Have 1D functions for coordinate transformation. [D] 
+* Debug coordinate transformations [see code for comments]. [IP]
+* Test edge cases for coordinate transformations. [D]
+* Use Cartesian Indices. [D]
 * To check Gaussian integration accuracy, set the upper limit on the threshold of allowed error using eps.
 
 ### 9th February 2018
-* Write plotting scripts for Julia. Use HDF5 (JDL?) to store output. [D]
+* Write plotting scripts for Julia.
 * H-convergence doesn't look good. Check where the error is on the grid. The error should go down as 1/2^n. 
 * Have test cases for the restriction and prolongation routines. Test R.P = I and (P.R)^2 = P.R
 * Test Gaussian Integration. [D]
 * Test the convergence routines with exact functions (polynomials).[D]
-* Project the boundary conditions onto the grid (current errors could be due to aliasing). 
+* Project the boundary conditions onto the grid (current errors could be due to aliasing). [D]
 
 ### 1st February 2018
-* Use enums for basis type or boundary types
-* Convert patch interpolation operations to element-wise operations.
+* Use enums for basis type or boundary types. 
+* Convert patch interpolation operations to element-wise operations. [D]
 
 ### 30th January 2018
-* Have methods to go from a single patch to multiple patches. Note that you have different dimensional vector spaces. These are the restriction and prolongation routines.
+* Have methods to go from a single patch to multiple patches. Note that you have different dimensional vector spaces. These are the restriction and prolongation routines. [IP]
 * Figure out the actual work done by the algorithm and the cost of memory access. Accessing memory is ~100 times more expensive than a floating point operation.
-* Dump data using standard libraries for visualization. For eg.; use HDF5. 
+* Dump data using standard libraries for visualization. For eg.; use HDF5. [D. Using JDL.]
 * Have the ability to go from p to p+1 modes by padding the coefficient matrix.
  
 ### 20th January 2018
 * Use rational numbers for a test case [TD]
-* Compute the coefficients direction wise. This is much cheaper than doing the entire matrix solve. [D]
+* Compute the coefficients direction wise. This is much cheaper than doing the entire matrix solve. [?]
 * Pass in a tuple of boundary conditions in the future. [F]
 
 ### 16th January 2018
-* Express the operator and boundary conditions as D+B, instead of replacing rows.
+* Express the operator and boundary conditions as D+B, instead of replacing rows.[IP]
 * Check the commutativity of the derivative operator. [D]
 * Have a test case to check summation by parts property. [TD]
 * Have a function that takes in the boundaries and gives a patch. [D]
 * Have custom types representing patches and boundaries. [D]
 * Implement Futures. Futures should always be initialized for the most expensive parts of the computation. [TD]
-* Test h and p convergence. [D]
+* Test h and p convergence. [IP]
