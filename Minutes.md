@@ -34,7 +34,7 @@
 ### 30th January 2018
 * Have methods to go from a single patch to multiple patches. Note that you have different dimensional vector spaces. These are the restriction and prolongation routines.
 * Figure out the actual work done by the algorithm and the cost of memory access. Accessing memory is ~100 times more expensive than a floating point operation.
-* Dump data using standard libraries for visualization. For eg.; use HDF5. [D. Using JDL.]
+* Dump data using standard libraries for visualization. For eg.; use HDF5.
 * Have the ability to go from p to p+1 modes by padding the coefficient matrix.
  
 ### 20th January 2018
