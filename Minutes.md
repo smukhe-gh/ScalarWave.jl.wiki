@@ -2,7 +2,8 @@
 
 ### 27th February 2018
 * To project functions on the patch/boundary, compute at 2N modes, and then keep only N modes (to prevent aliasing).
-* Look into Julia profiling.
+* Profile the functions--identify hotspots.
+* Investigate why QuadGK is so slow.
 
 ### 21st February 2018
 * Sketch a plan for layering up the code. Patches should know as little as possible about their environment.
