@@ -1,5 +1,10 @@
 # Meeting Minutes
 
+### 6th March 2018
+* Document the numerical methods.
+* Test h-convergence with a PDE. Choose 2 points in each patch, since then the error is rather large. 
+* Projected functions can be discontinuous at the boundaries. Convince yourself about this. 
+
 ### 27th February 2018
 * To project functions on the patch/boundary, compute at 2N modes, and then keep only N modes (to prevent aliasing).
 * Profile the functions--identify hotspots.
@@ -7,7 +12,7 @@
 
 ### 21st February 2018
 * Sketch a plan for layering up the code. Patches should know as little as possible about their environment.
-* Re-define the functions such that a patch only knows of coordinate bounds.
+* Re-define the functions such that a patch only knows of coordinates.
 * Re-write functions to represent a function on a patch/multiple patches.
 
 ### 20th February 2018
