@@ -1,5 +1,8 @@
 # Meeting Minutes
 
+### 16th March 2018
+* h-convergence is now under control. Solve a vector wave equation in a curved background using spatial compactification.
+
 ### 6th March 2018
 * Document the numerical methods.
 * Test h-convergence with a PDE. Choose 2 points in each patch, since then the error is rather large. 
