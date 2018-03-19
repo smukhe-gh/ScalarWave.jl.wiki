@@ -1,7 +1,11 @@
 # Meeting Minutes
 
 ### 16th March 2018
-* h-convergence is now under control. Solve a vector wave equation in a curved background using spatial compactification.
+* h-convergence is now under control. Solve a vector wave equation on a curved background using spatial compactification.
+
+### 13th March 2-18
+* h-convergence has problems for np = 243 even for exact polynomials. Fix this. 
+* Can we use our infrastructure for initial data solver? Start with an initial guess; impose boundary conditions patchwise, and solve a sparse linear system using iterative solvers.
 
 ### 6th March 2018
 * Document the numerical methods.
