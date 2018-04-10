@@ -1,5 +1,15 @@
 # Meeting Minutes
 
+### 10th April 2018
+* Solve the scalar wave equation in a curved background in Kruskal coordinates. 
+* Figure out the changes required to solve the wave equation in the compactified domain.
+* Compute the energy fluxes around the boundaries. Figure out how to integrate a vector field on a curved manifold. 
+* How do we check for well-posedness in a null formulation?
+* Test summation-by-parts. This is quite important as it checks for well-posedness. One can also test the bounds on error to check if we are solving a well-posed initial value problem.
+* Use MPI with futures? 
+* Assign futures randomly to processes. This could help with evenly distributing the load. One could also create a work queue and assign work to processes (see work stealing?) but this is more involved.
+* In 2+1 dimensions, with r, \theta coordinates, one needs to be careful while computing derivatives near the origin. Find analytical expressions that respect the symmetries (think A_{\mu}) and have consistency checks in place (Eigenfunctions of the Laplace operator?). 
+
 ### 16th March 2018
 * h-convergence is now under control. Solve a vector wave equation on a curved background using spatial compactification.
 
