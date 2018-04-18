@@ -1,5 +1,12 @@
 # Meeting Minutes
 
+### 18th April 2018
+* Visualize the coordinate transformations and the spacetime. You should have a feel for what values of the Kruskal coordinates correspond to the standard Schwarzschild coordinates. You can also compute the expansions. 
+* Allow for logarithmic or even arbitrary grid spacing, since this should be dictated by the spacetime and the field you're putting on it.
+* The coordinate transformations should be robust--use a bracket to find the root.
+* For the conformal invariance, add the terms in the action which leaves the *form* of the action invariant.
+* First, implement the compactified spacetime in Minkowski and then Schwarzschild.
+
 ### 10th April 2018
 * Solve the scalar wave equation in a curved background in Kruskal coordinates. 
 * Figure out the changes required to solve the wave equation in the compactified domain.
