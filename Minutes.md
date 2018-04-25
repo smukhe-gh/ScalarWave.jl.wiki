@@ -1,5 +1,10 @@
 # Meeting Minutes
 
+### 24th April
+* Talk to Eric or Badri about the energy computation on the null hypersurface.
+* Find coordinates that are well suited for large r. The current {u,v} coordinates don't span well for large r's.
+* Compute scattering with a space-time potential "PI".
+
 ### 18th April 2018
 * Visualize the coordinate transformations and the spacetime. You should have a feel for what values of the Kruskal coordinates correspond to the standard Schwarzschild coordinates. You can also compute the expansions. 
 * Allow for logarithmic or even arbitrary grid spacing, since this should be dictated by the spacetime and the field you're putting on it.
