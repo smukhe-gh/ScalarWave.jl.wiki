@@ -4,7 +4,10 @@
 * Impose symmetry on the field, not on the background, by setting the derivatives in theta and phi to zero. However, is this a consistent choice?
 * Check out Kaluza-Klien reduction.
 * Check how the grid distorts upon compactification. 
-* Compute the expansion over the field.
+* Check if you're able to represent the metric accurately.
+* Compute the expansion, Hawking mass, and the action as diagnostics. 
+* Test if the action is indeed minimum for the metric by perturbing along a parameter.
+* Check at every point if the metric satisfies the field equations. 
 
 ### 1st May 2018
 * Conformal compactification in 1+1 is boring. As the next step, go to 3+1 in spherical symmetry, which is effectively still 1+1. 
