@@ -1,6 +1,19 @@
 # Meeting Minutes
 
-### 24th April
+### 8th May 2018
+* Impose symmetry on the field, not on the background, by setting the derivatives in theta and phi to zero. However, is this a consistent choice?
+* Check out Kaluza-Klien reduction.
+* Check how the grid distorts upon compactification. 
+* Compute the expansion over the field.
+
+### 1st May 2018
+* Conformal compactification in 1+1 is boring. As the next step, go to 3+1 in spherical symmetry, which is effectively still 1+1. 
+* Fix issues with convergence for a larger number of elements. This is crucial for going to 3+1.
+* Structure-of-Arrays vs. Arrays-of-Structures. Have routines that implement both. The former is efficient for global operations, while the latter is more suitable for pointwise computation.  
+* Have operations defined for tensorial quantities.
+* Make convergence tests for potential.
+
+### 24th April 2018
 * Talk to Eric or Badri about the energy computation on the null hypersurface.
 * Find coordinates that are well suited for large r. The current {u,v} coordinates don't span well for large r's.
 * Compute scattering with a space-time potential "PI".
