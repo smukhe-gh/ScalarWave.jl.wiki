@@ -1,5 +1,12 @@
 # Meeting Minutes
 
+### 3rd July
+* Move to non-compactified Schwarzschild background. 
+* To fix issues, use distorted coordinates for Minkowski spacetime. 
+* Try a simpler problem for compactification; for example the Poisson equation in 1D. 
+* Compute on Vaidya spacetime--testbed for HR? 
+* Constructing the operator is computationally intensive--find ways to speed it up.
+
 ### 8th May 2018
 * Impose symmetry on the field, not on the background, by setting the derivatives in theta and phi to zero. However, is this a consistent choice?
 * Check out Kaluza-Klien reduction.
