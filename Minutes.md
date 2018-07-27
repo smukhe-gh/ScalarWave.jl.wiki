@@ -1,5 +1,11 @@
 # Meeting Minutes
 
+### 26th July
+* We were solving the wave operator instead of the action operator. What additional terms do we need to fix this?
+* Visualize the Green's function for the operator--domain of dependence?
+* Finite element approach to Einstein's equations in terms of differential forms.
+* Use Lagrange multipliers to impose boundary conditions at the level of the action. 
+ 
 ### 3rd July
 * Move to non-compactified Schwarzschild background. 
 * To fix issues, use distorted coordinates for Minkowski spacetime. 
