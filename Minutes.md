@@ -1,12 +1,18 @@
 # Meeting Minutes
 
-### 26th July
+### 3rd August 2018
+* Test summation-by-parts for a spectral discretization. This is cool.
+* One cannot impose derivatives on the null boundaries.
+* Choose different weights to see if you can get the WB operator to be diagonal. Can this work for an action 
+principle? 
+
+### 26th July 2018
 * We were solving the wave operator instead of the action operator. What additional terms do we need to fix this?
 * Visualize the Green's function for the operator--domain of dependence?
 * Finite element approach to Einstein's equations in terms of differential forms.
 * Use Lagrange multipliers to impose boundary conditions at the level of the action. 
  
-### 3rd July
+### 3rd July 2018
 * Move to non-compactified Schwarzschild background. 
 * To fix issues, use distorted coordinates for Minkowski spacetime. 
 * Try a simpler problem for compactification; for example the Poisson equation in 1D. 
