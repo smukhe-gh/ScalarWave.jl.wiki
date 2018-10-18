@@ -1,5 +1,10 @@
 # Meeting Minutes
 
+### 18th October 2018
+* Compute scattering amplitude for the Schwarzschild case
+* Check coefficient fall-off and automatic convergence. 
+* Solving the scalar wave equation with a dynamical field--what changes? 
+
 ### 3rd August 2018
 * Test summation-by-parts for a spectral discretization. This is cool.
 * One cannot impose derivatives on the null boundaries.
